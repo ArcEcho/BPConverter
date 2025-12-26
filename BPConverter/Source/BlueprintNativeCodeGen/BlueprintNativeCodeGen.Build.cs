@@ -32,8 +32,9 @@ public class BlueprintNativeCodeGen : ModuleRules
                 "Kismet",
                 "DesktopWidgets",
 				"ToolMenus",
-				"UMGEditor"
-            }
+				"UMGEditor",
+				"Persona",
+			}
 		);
 
         DynamicallyLoadedModuleNames.AddRange(

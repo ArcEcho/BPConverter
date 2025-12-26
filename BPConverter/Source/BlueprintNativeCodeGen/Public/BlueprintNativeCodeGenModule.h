@@ -6,6 +6,7 @@
 
 class FWorkflowAllowedTabSet;
 class FBlueprintEditor;
+class FAssetEditorToolkit;
 
 class FBlueprintNativeCodeGenModule : public IModuleInterface
 {
@@ -15,6 +16,9 @@ public:
 	virtual void StartupModule() override;
 	virtual void ShutdownModule() override;
 
+
 private:
 	void HandleGatherBlueprintMenuExtensions(TSharedPtr<FExtender> InExtender, UBlueprint* InBlueprintObj);
+
+	void HandlePersonaRegisteredTabs(FWorkflowAllowedTabSet& InTabSet, TSharedPtr<FAssetEditorToolkit> InAssetEditorToolkit);
 };
