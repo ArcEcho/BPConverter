@@ -1524,7 +1524,9 @@ void FEmitDefaultValueHelper::AddStaticFunctionsForDependencies(FEmitterLocalCon
 {
 	constexpr bool bBootTimeEDL = USE_EVENT_DRIVEN_ASYNC_LOAD_AT_BOOT_TIME;
 
-	const bool bEnableBootTimeEDLOptimization = IsEventDrivenLoaderEnabledInCookedBuilds() && bBootTimeEDL;
+	// @zhouminyi IsEventDrivenLoaderEnabledInCookedBuilds has been removed in UE5.7, and we may not should concern about it.
+	//const bool bEnableBootTimeEDLOptimization = IsEventDrivenLoaderEnabledInCookedBuilds() && bBootTimeEDL;
+	const bool bEnableBootTimeEDLOptimization = false;
 
 	// HELPERS
 	UStruct* SourceStruct = Context.Dependencies.GetActualStruct();

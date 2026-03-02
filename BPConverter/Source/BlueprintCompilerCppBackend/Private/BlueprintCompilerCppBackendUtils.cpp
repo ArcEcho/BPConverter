@@ -19,6 +19,7 @@
 #include "BlueprintCompilerCppBackend.h"
 #include "Animation/AnimBlueprint.h"
 #include "StructUtils/UserDefinedStruct.h"
+#include "Misc/StringOutputDevice.h"
 
 #include "BPConverterDebugHelper.h"
 
